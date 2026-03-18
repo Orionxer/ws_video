@@ -118,13 +118,13 @@ const VIDEO_FILE_PATH = path.join(__dirname, 'resource', 'your_video.mp4');
 修改 `server/server.js` 中的 `PORT` 常量：
 
 ```javascript
-const PORT = 9090; // 改为你需要的端口
+const PORT = 8080; // 改为你需要的端口
 ```
 
 同时修改 `client/client.js` 中的 `WS_URL`：
 
 ```javascript
-const WS_URL = 'ws://localhost:9090';
+const WS_URL = 'ws://localhost:8080';
 ```
 
 ## 实现细节
